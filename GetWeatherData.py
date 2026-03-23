@@ -17,6 +17,7 @@ class Location:
     timezone: str
 
 
+
 MONTREAL = Location(
     name="Montreal, QC",
     lat=45.5017,
